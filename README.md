@@ -7,7 +7,7 @@ hey, i'm aiyan. i make software run where it isn't supposed to.
 **right now**
 
 - [anathema](https://github.com/riftaway7-code/anathema): booting real macOS 27 on a regular PC with our own bootloader
-- [ori-wotw-mac-port](https://github.com/thecatthatflies/glade): porting ori and the will of the wisps (with blind forest coming soon) to mac, bring your own copy
+- [glade](https://github.com/thecatthatflies/glade): porting ori and the will of the wisps (with blind forest coming soon) to mac, bring your own copy
 
 **things i've made**
 
